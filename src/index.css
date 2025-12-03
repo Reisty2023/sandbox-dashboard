@@ -1,0 +1,400 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+ @import url('https://fonts.cdnfonts.com/css/optima');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body {
+  margin: 0;
+  padding: 0%;
+  font-family: 'outfit', sans-serif;
+}
+
+*::-webkit-scrollbar {
+width:0px !important;
+}
+
+.box-shadow{
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.button {
+  cursor: pointer;
+  transition: all 0.3s ease !important;
+  position: relative;
+  overflow: hidden;
+
+}
+
+.button:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+
+.button:active {
+  transform: translateY(0);
+}
+
+.button:disabled {
+  opacity: 0.8;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.optima{
+  font-family: optima;
+  font-weight: 700;
+}
+/* Hide scrollbar for Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color:transparent transparent;
+}
+
+/* Hide scrollbar for Edge and IE */
+* {
+  -ms-overflow-style: none;
+}
+
+.bounce-twice {
+  animation: bounceTwice 2s infinite;
+}
+
+@keyframes bounceTwice {
+  0% {
+    transform: translateY(0);
+  }
+  10% {
+    transform: translateY(-6px);
+  }
+  20% {
+    transform: translateY(0);
+  }
+
+  /* second bounce */
+  30% {
+    transform: translateY(-6px);
+  }
+  40% {
+    transform: translateY(0);
+  }
+
+  /* pause from 40% to 100% */
+  100% {
+    transform: translateY(0);
+  }
+}
+
+
+.show_scrollbar{
+  scrollbar-width: thin !important;
+  scrollbar-color: #cccccc1a #1a1a1a !important;
+}
+.show_scrollbar::-webkit-scrollbar{
+width:5px !important;
+margin:5px !important;
+}
+
+.show_scrollbar::-webkit-scrollbar-thumb {
+  background-color: #ccc !important;
+  width: 5px;
+  border-radius: 5px;
+  margin: 5px !important;
+}
+
+.custom-card {
+  background-color: #1a1a1a;
+  border-radius: 10px;
+  box-shadow: 
+    rgba(50, 50, 93, 0.25) 0px 30px 60px -12px,
+    rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;
+}
+
+
+.slide-in{
+  top:0;
+  left:0;
+  width:100%;
+  height: 100vh;
+  transform-origin: bottom;
+}
+
+
+.hide_scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide_scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.show_scrollbar{
+    scrollbar-width: 10px;
+}
+
+.ql-editor {
+  font-family: 'outfit' !important;
+  margin-top: 10px !important;
+  font-weight: 300 !important;
+}
+
+::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+}
+
+
+.paystack-button {
+  background-color: #bc172f;
+  border: none;
+  padding: 10px;
+  font-family: outfit;
+  font-weight: 400;
+  width: 150px;
+  color: #fff;
+  margin-top: 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.paystack-button-disabled {
+  background-color: #d7d7d7;
+  cursor: not-allowed;
+  padding: 10px;
+  font-family: outfit;
+  font-weight: 400;
+  width: 150px;
+  border: none;
+  color: #9f9f9f;
+  margin-top: 20px;
+  border-radius: 5px;
+}
+
+.grid_lines {
+  background:
+    linear-gradient(to right, #dddddd27 0.5px, transparent 0.5px),
+    linear-gradient(to bottom, #dddddd27 0.5px, transparent 0.5px);
+  background-size: 20px 20px;
+  color: #0e0d0d
+}
+
+.ql-editor {
+  font-family: 'outfit' !important;
+  padding: 20px 20px !important;
+  margin-top: 0px !important;
+  font-weight: 300 !important;
+  color:#fff;
+  font-size: 16px !important;
+  border: none !important
+}
+
+.ql-toolbar{
+    background-color: #3F4349 !important;
+    border: none !important
+}
+.ql-container{
+min-height: 300px;
+border: none !important
+}
+
+.editor{
+  min-height: 100px;
+}
+
+/* Change ReactQuill toolbar icon color */
+.ql-toolbar .ql-stroke {
+  stroke: white !important;
+}
+
+.ql-toolbar .ql-fill {
+  fill: white;
+  /* For icons with fills */
+}
+
+.ql-toolbar .ql-picker {
+  color: white !important;
+  /* For dropdown labels */
+}
+
+.ql-toolbar .ql-picker-options {
+  background-color: #333 !important;
+  /* Dropdown background color for better visibility */
+}
+
+.ql-toolbar .ql-picker-item {
+  color: white;
+  /* Dropdown text color */
+}
+
+.ql-toolbar .ql-active {
+  color: white;
+  /* Active toolbar item */
+  stroke: white;
+  /* Active stroke */
+}
+
+.MuiModal-root:focus {
+  outline: none;
+}
+
+.MuiModal-root .MuiBox-root:focus {
+  outline: none;
+}
+
+.hexagon {
+  width: 100px;
+  height: 58px;
+  background-color: #ccc;
+  position: relative;
+  margin: 20px;
+}
+
+.hexagon:before,
+.hexagon:after {
+  content: '';
+  position: absolute;
+  width: 0;
+  border-left: 50px solid transparent;
+  /* Half of the width */
+  border-right: 50px solid transparent;
+  /* Half of the width */
+}
+
+.hexagon:before {
+  bottom: 100%;
+  /* Position above the main rectangle */
+  border-bottom: 29px solid #ccc;
+  /* Half the height for the top triangle */
+}
+
+.hexagon:after {
+  top: 100%;
+  /* Position below the main rectangle */
+  border-top: 29px solid #ccc;
+  /* Half the height for the bottom triangle */
+}
+.two-line-ellipsis {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  /* Number of lines to show */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+.loader {
+  width: 40px;
+  height: 40px;
+  display: inline-block;
+  position: relative;
+}
+.loader::after,
+.loader::before {
+  content: '';  
+  box-sizing: border-box;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #fff;
+  position: absolute;
+  left: 0;
+  top: 0;
+  animation: animloader 2s linear infinite;
+}
+.loader::after {
+  animation-delay: 1s;
+}
+
+
+
+@keyframes animloader {
+  0% {
+    transform: scale(0);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0;
+  }
+}
+    
+.center {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  height: 100vh;
+}
+
+.circle {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  box-shadow: 0px 0px 1px 1px #0000001a;
+}
+
+.pulse {
+  animation: pulse-animation 2s infinite;
+}
+.pulse2 {
+  animation: pulse-animation2 2s infinite;
+}
+.pulse3 {
+  animation: pulse-animation3 2s infinite;
+}
+
+@keyframes pulse-animation {
+  0% {
+    box-shadow: 0 0 0 0px rgba(230, 167, 91, 0.2);
+  }
+  100% {
+    box-shadow: 0 0 0 20px rgba(139, 224, 83, 0);
+  }
+}
+@keyframes pulse-animation2 {
+  0% {
+    box-shadow: 0 0 0 0px rgba(123, 235, 110, 0.2);
+  }
+  100% {
+    box-shadow: 0 0 0 20px rgba(139, 224, 83, 0);
+  }
+}
+@keyframes pulse-animation3 {
+  0% {
+    box-shadow: 0 0 0 0px rgba(104, 191, 232, 0.2);
+  }
+  100% {
+    box-shadow: 0 0 0 20px rgba(139, 224, 83, 0);
+  }
+}
+
+
+.loader2 {
+  width: 40px;
+  height: 40px;
+  display: inline-block;
+  position: relative;
+  background: #FFF;
+  box-sizing: border-box;
+  animation: flipX 1s linear infinite;
+}
+
+@keyframes flipX {
+  0% {
+    transform: perspective(200px) rotateX(0deg) rotateY(0deg);
+  }
+  50% {
+    transform: perspective(200px) rotateX(-180deg) rotateY(0deg);
+  }
+  100% {
+    transform: perspective(200px) rotateX(-180deg) rotateY(-180deg);
+  }
+}
+    
+      
+    
